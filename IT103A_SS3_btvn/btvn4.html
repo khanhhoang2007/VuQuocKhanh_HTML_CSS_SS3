@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 4</title>
+</head>
+<body>
+    <form action="">
+        <table>
+            <tr>
+                <td><label for="username">Họ và tên:</label></td>
+                <td><input type="text" name="username" id="username"></td>
+            </tr>
+            <tr>
+                <td><label for="date">Ngày sinh:</label></td>
+                <td><input type="date" name="date" id="date"></td>
+            </tr>
+
+            <tr>
+                <td><label>Giới tính:</label></td>
+                <td>
+                    <input type="radio" name="gender" value="male"> Nam
+                    <input type="radio" name="gender" value="female"> Nữ
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="cccd">Số CCCD:</label></td>
+                <td><input type="number" name="cccd" id="cccd" min="100000000000" max="999999999999"></td>
+            </tr>
+
+            <tr>
+                <td><label for="noicap">Nơi cấp:</label></td>
+                <td><input type="text" name="noicap" id="noicap" size="30"></td>
+            </tr>
+
+            <tr>
+                <td><label for="sdt">Số điện thoại:</label></td>
+                <td><input type="number" name="sdt" id="sdt"></td>
+            </tr>
+
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" name="email" id="email"></td>
+            </tr>
+
+            <tr>
+                <td><label>Địa chỉ thường trú:</label></td>
+                <td><textarea rows="4" cols="40"></textarea></td>
+            </tr>
+
+            <tr>
+                <td><label>Địa chỉ tạm trú:</label></td>
+                <td><textarea rows="4" cols="40"></textarea></td>
+            </tr>
+
+            <tr>
+                <td><label>Loại CCCD:</label></td>
+                <td>
+                    <input type="radio" name="lcccd" value="newcccd"> CCCD mới
+                    <input type="radio" name="lcccd" value="oldcccd"> CCCD cũ
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="nation">Dân tộc:</label></td>
+                <td><input type="text" name="nation" id="nation"></td>
+            </tr>
+
+            <tr>
+                <td><label for="religion">Tôn giáo:</label></td>
+                <td><input type="text" name="religion" id="religion"></td>
+            </tr>
+
+            <tr>
+                <td><label for="quoctich">Quốc tịch:</label></td>
+                <td><input type="text" name="quoctich" id="quoctich"></td>
+            </tr>
+
+            <tr>
+                <td><label for="namebome">Họ tên cha/mẹ:</label></td>
+                <td><input type="text" name="namebome" id="namebome"></td>
+            </tr>
+
+            <tr>
+                <td><label for="cccdbome">CCCD cha/mẹ:</label></td>
+                <td><input type="number" name="cccdbome" id="cccdbome"></td>
+            </tr>
+
+            <tr>
+                <td><label for="city">Tỉnh/Thành phố:</label></td>
+                <td>
+                    <select name="city" id="city">
+                        <option value="">Chọn Tỉnh/Thành phố</option>
+                        <option value="hanoi">Hà Nội</option>
+                        <option value="hochiminh">TP. Hồ Chí Minh</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="submit" value="Gửi thông tin">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</body>
+</html>
